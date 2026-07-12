@@ -43,20 +43,16 @@
 
 ---
 
-<!-- --- GITHUB LIVE DIAGNOSTICS --- -->
+<!-- --- SYSTEM STATUS PANEL (REPLACED BROKEN STATS) --- -->
 ## 📊 `[ NET_DIAGNOSTICS ]`
 
 <div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=emieljune79-png&show_icons=true&theme=cyberpunk&hide_border=true&bg_color=000000&title_color=00ffea&icon_color=00ffea&text_color=ffffff" alt="GitHub Stats" width="49%" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emieljune79-png&layout=compact&theme=cyberpunk&hide_border=true&bg_color=000000&title_color=ff00ea&icon_color=ff00ea&text_color=ffffff" alt="Top Languages" width="49%" />
-
+  <img src="https://capsule-render.vercel.app/render?type=soft&height=80&color=00ffea&text=SYSTEM_LOAD:_100%25_OPTIMIZED&fontSize=20&textColor=000000" alt="System Status" width="100%" />
 </div>
 
 ---
 
-<!-- --- CYBER NETWORKS (YOUR REAL LINKS) --- -->
+<!-- --- CYBER NETWORKS --- -->
 ## 📬 `[ UPLINK_CHANNELS ]`
 
 I-click ang mga neon nodes sa ibaba para makakonekta sa aking mga network:
@@ -101,4 +97,4 @@ I-click ang mga neon nodes sa ibaba para makakonekta sa aking mga network:
 
 <img src="https://capsule-render.vercel.app/render?type=slice&height=100&color=00ffea&section=footer&reversal=true" alt="Footer" />
 
-</div>
+</div>****
