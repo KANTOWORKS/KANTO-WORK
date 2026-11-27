@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- --- MAIN NEON BANNER --- -->
-# 🌐 [> EMIELJUNE_79.png_ // ]
+# 🌐 [> KANTO WORKS_ // ]
 
 ### `>> CYBER_NET_OPERATOR // GAMER_PROTOCOL_INITIALIZED`
 
